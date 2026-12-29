@@ -1,0 +1,46 @@
+
+print("IBM CALL FOR CODE - WEEK 1")
+print("Programming Baseline Exercises")
+
+# 1. Variables and Data Types
+name = "Student"
+age = 20
+score = 85.5
+
+print("\n1. Student Details")
+print("Name:", name)
+print("Age:", age)
+print("Score:", score)
+
+# 2. Input and Output
+number = int(input("\n2. Enter a number: "))
+print("Square:", number * number)
+
+# 3. Conditional Statements
+num = int(input("\n3. Enter a number: "))
+
+if num > 0:
+    print("Positive number")
+elif num < 0:
+    print("Negative number")
+else:
+    print("Zero")
+
+# 4. Loops
+print("\n4. Multiplication Table")
+n = int(input("Enter table number: "))
+
+for i in range(1, 6):
+    print(n, "x", i, "=", n * i)
+
+# 5. Basic Data Processing
+marks = [75, 80, 90, 65, 85]
+
+print("\n5. Basic Data Processing")
+print("Marks:", marks)
+print("Total:", sum(marks))
+print("Average:", sum(marks) / len(marks))
+print("Highest:", max(marks))
+print("Lowest:", min(marks))
+
+print("\nAll exercises completed successfully!")
